@@ -1,99 +1,45 @@
-# 🚀 3D Developer Portfolio Website (React + TypeScript + Three.js)
+# 3D Developer Portfolio Website
 
-[![3D portfolio preview (click to watch video)](./Screenshot_2026-04-08_22-10-00.png)](./screen-capture%20(13).webm)
+Builds a 3D developer portfolio site with React TypeScript Three.js GSAP and WebGL animations.
 
-A modern, high-performance **3D developer portfolio website** built with **React**, **TypeScript**, **Three.js**, **GSAP**, and **WebGL**.
+**Status:** Working prototype | **Stack:** React, TypeScript, Three.js | **Run:** `npm run dev`
 
-If you’re a developer looking for a **portfolio template** that feels premium, interactive, and memorable—this repo is for you.
+[What It Does](#what-it-does) · [Quickstart](#quickstart) · [Project Structure](#project-structure)
 
-> Live preview: https://www.redoyanulhaque.me/
+## What It Does
 
----
+* **3D scene:** Renders an interactive character scene with Three.js and WebGL through React Three Fiber components in `src/components/Character/`.
+* **Motion:** Drives scroll and entrance animation with GSAP utilities in `src/components/utils/`.
+* **Sections:** Presents hero, about, career, education, work, notable projects, and contact sections as separate React components.
+* **Content config:** Keeps name and profile details in `src/config.ts` so the site text can be updated in one place.
 
-## ✨ Highlights
-
-- **3D / WebGL experience** powered by **Three.js**
-- Smooth animations with **GSAP**
-- Modern **React + TypeScript** codebase
-- Fast, responsive UI (desktop + mobile)
-- Designed for developers, engineers, programmers, and creators
-
----
-
-## 🧰 Tech Stack
-
-- **React**
-- **TypeScript**
-- **Three.js / WebGL**
-- **GSAP**
-- **HTML / CSS / JavaScript**
-
----
-
-## 🚀 Getting Started
-
-### 1) Clone
-
-```bash
-git clone https://github.com/red1-for-hek/portfolio-website.git
-cd portfolio-website
-```
-
-### 2) Install
+## Quickstart
 
 ```bash
 npm install
-```
-
-### 3) Run locally
-
-```bash
 npm run dev
 ```
 
-### 4) Build
+Build the production bundle with `npm run build` and preview it with `npm run preview`. Both scripts are defined in `package.json`.
 
-```bash
-npm run build
+## Project Structure
+
+```text
+index.html              Page shell and title
+src/main.tsx            Application entry point
+src/App.tsx             Root component and routing
+src/config.ts           Name and profile configuration
+src/components/         Page sections and shared interface parts
+src/components/Character/  Three.js character scene
+src/pages/              Works and play pages
+src/data/               Scene data
+public/                 Images, models, audio, and video assets
+api/chat.js             Chat endpoint
+package.json            Scripts and dependencies
 ```
 
----
+The project is available under the MIT License. See `LICENSE` for the full text.
 
-## 🧩 Customize (Quick Guide)
+Built by Aravind Kumar. More systems at github.com/stack-overflow-survivor
 
-Typical things you’ll want to update:
-
-- **Your name + hero section text**
-- **Projects list**
-- **Social links** (GitHub, LinkedIn, email)
-- **SEO meta title/description**
-
----
-
-## ⭐ Support
-
-If you found this useful:
-
-- Please **star** the repository (it helps a lot)
-- Share it with a friend who needs a portfolio template
-- Sponsor via the **Sponsor** button on GitHub (if available in your region)
-
----
-
-## 🤝 Connect
-
-- LinkedIn: https://www.linkedin.com/in/red1-for-hek/
-
----
-
-## 🏷️ Recommended GitHub Topics (add in repo settings)
-
-Add these topics to improve GitHub search visibility:
-
-`portfolio` `developer-portfolio` `portfolio-website` `portfolio-template` `3d-portfolio` `react` `typescript` `threejs` `webgl` `gsap` `frontend` `vite`
-
----
-
-## 🪪 License
-
-This project is open source and available under the **MIT License**. See [LICENSE](LICENSE).
+Part of a public AI engineering portfolio covering serving, agents, retrieval, and evaluation.
